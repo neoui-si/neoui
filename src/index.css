@@ -1,0 +1,276 @@
+@import "@fontsource-variable/ibm-plex-sans/wght.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "tailwindcss" source(none);
+@source "./";
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* neo/ui: Compact's pill corner until the theme studio sets the chosen scale. */
+  --radius-pill: 0.25rem;
+  --background: #fafafa;
+  --foreground: #202020;
+  --card: #ffffff;
+  --card-foreground: #202020;
+  --popover: #ffffff;
+  --popover-foreground: #202020;
+  --primary: #18181b;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #202020;
+  --muted: #f5f5f5;
+  --muted-foreground: #666666;
+  --accent: #f0f0ff;
+  --accent-foreground: #18181b;
+  --destructive: #d82525;
+  --destructive-foreground: #ffffff;
+  --border: #e5e5e5;
+  --input: #8c8c8c;
+  --ring: #3d5afe;
+  --chart-1: #18181b;
+  --chart-2: #1c9485;
+  --chart-3: #a88f00;
+  --chart-4: #b247d5;
+  --chart-5: #e74369;
+  --radius: 0.25rem;
+  --success: #11813b;
+  --success-foreground: #ffffff;
+  --warning: #a95c05;
+  --warning-foreground: #ffffff;
+  --info: #2563eb;
+  --info-foreground: #ffffff;
+  --neo-font-sans: "IBM Plex Sans Variable", system-ui, sans-serif;
+  --neo-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  /* neo/ui theme v3: motion tokens; a studio theme may replace them. */
+  --neo-duration-fast: 150ms;
+  --neo-duration-base: 200ms;
+  --neo-duration-slow: 260ms;
+  --neo-duration-slower: 650ms;
+  --neo-stagger: 45ms;
+  --neo-ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --neo-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --neo-ease-emphasized: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: light;
+  --font-sans: "IBM Plex Sans Variable", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.3333;
+  --neo-tracking-xs: 0.027em;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.2857;
+  --neo-tracking-sm: 0.011em;
+  --text-base: 1rem;
+  --text-base--line-height: 1.375;
+  --neo-tracking-base: 0em;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.3333;
+  --neo-tracking-lg: 0em;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.4;
+  --neo-tracking-xl: 0em;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 1.2857;
+  --neo-tracking-2xl: 0em;
+  --text-3xl: 2rem;
+  --text-3xl--line-height: 1.25;
+  --neo-tracking-3xl: 0em;
+  --text-4xl: 2.625rem;
+  --text-4xl--line-height: 1.1905;
+  --neo-tracking-4xl: 0em;
+  --text-5xl: 3.375rem;
+  --text-5xl--line-height: 1.1852;
+  --neo-tracking-5xl: 0em;
+  --text-6xl: 3.75rem;
+  --text-6xl--line-height: 1.1667;
+  --neo-tracking-6xl: 0em;
+  --neo-radius-xs: 0.125rem;
+  --neo-radius-sm: 0.1875rem;
+  --neo-radius-md: 0.25rem;
+  --neo-radius-lg: 0.25rem;
+  --neo-radius-xl: 0.375rem;
+  --neo-radius-2xl: 0.375rem;
+  --neo-radius-3xl: 0.375rem;
+  --neo-radius-4xl: 0.375rem;
+  --neo-radius-pill: 0.25rem;
+  --neo-shadow-xs: 0 0 #0000;
+  --neo-shadow-sm: 0 0 #0000;
+  --neo-shadow-md: 0 1px 3px rgb(0 0 0 / 0.08);
+  --neo-shadow-lg: 0 2px 6px rgb(0 0 0 / 0.18);
+  --neo-shadow-xl: 0 4px 12px rgb(0 0 0 / 0.2);
+  --neo-shadow-2xl: 0 8px 24px rgb(0 0 0 / 0.24);
+}
+.dark {
+  --background: #181818;
+  --foreground: #eeeeee;
+  --card: #1b1b1b;
+  --card-foreground: #eeeeee;
+  --popover: #1b1b1b;
+  --popover-foreground: #eeeeee;
+  --primary: #e7e7ec;
+  --primary-foreground: #000000;
+  --secondary: #242424;
+  --secondary-foreground: #eeeeee;
+  --muted: #242424;
+  --muted-foreground: #a3a3a3;
+  --accent: #221f3f;
+  --accent-foreground: #e7e7ec;
+  --destructive: #f87171;
+  --destructive-foreground: #000000;
+  --border: #303030;
+  --input: #6f6f6f;
+  --ring: #81a0fb;
+  --chart-1: #e7e7ec;
+  --chart-2: #27cfba;
+  --chart-3: #e8ca33;
+  --chart-4: #cd88e6;
+  --chart-5: #fe7b90;
+  --success: #4ade80;
+  --success-foreground: #000000;
+  --warning: #fbbf24;
+  --warning-foreground: #000000;
+  --info: #60a5fa;
+  --info-foreground: #000000;
+  color-scheme: dark;
+  --font-sans: "IBM Plex Sans Variable", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --neo-font-sans: "IBM Plex Sans Variable", "IBM Plex Sans", system-ui, sans-serif;
+  --neo-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --radius: 0.25rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.3333;
+  --neo-tracking-xs: 0.027em;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.2857;
+  --neo-tracking-sm: 0.011em;
+  --text-base: 1rem;
+  --text-base--line-height: 1.375;
+  --neo-tracking-base: 0em;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.3333;
+  --neo-tracking-lg: 0em;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.4;
+  --neo-tracking-xl: 0em;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 1.2857;
+  --neo-tracking-2xl: 0em;
+  --text-3xl: 2rem;
+  --text-3xl--line-height: 1.25;
+  --neo-tracking-3xl: 0em;
+  --text-4xl: 2.625rem;
+  --text-4xl--line-height: 1.1905;
+  --neo-tracking-4xl: 0em;
+  --text-5xl: 3.375rem;
+  --text-5xl--line-height: 1.1852;
+  --neo-tracking-5xl: 0em;
+  --text-6xl: 3.75rem;
+  --text-6xl--line-height: 1.1667;
+  --neo-tracking-6xl: 0em;
+  --neo-radius-xs: 0.125rem;
+  --neo-radius-sm: 0.1875rem;
+  --neo-radius-md: 0.25rem;
+  --neo-radius-lg: 0.25rem;
+  --neo-radius-xl: 0.375rem;
+  --neo-radius-2xl: 0.375rem;
+  --neo-radius-3xl: 0.375rem;
+  --neo-radius-4xl: 0.375rem;
+  --radius-pill: 0.25rem;
+  --neo-radius-pill: 0.25rem;
+  --neo-shadow-xs: 0 0 #0000;
+  --neo-shadow-sm: 0 0 #0000;
+  --neo-shadow-md: 0 1px 3px rgb(0 0 0 / 0.4);
+  --neo-shadow-lg: 0 2px 6px rgb(0 0 0 / 0.6);
+  --neo-shadow-xl: 0 4px 12px rgb(0 0 0 / 0.65);
+  --neo-shadow-2xl: 0 8px 24px rgb(0 0 0 / 0.7);
+  --neo-duration-fast: 150ms;
+  --neo-duration-base: 200ms;
+  --neo-duration-slow: 260ms;
+  --neo-duration-slower: 650ms;
+  --neo-stagger: 45ms;
+  --neo-ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --neo-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --neo-ease-emphasized: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@theme inline {
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  /* neo/ui: a fill that carries text. Primary, deepened to OKLCH L 0.48 when coloured, with a near-white tint on it. */
+  --color-primary-fill: oklch(from var(--color-primary) min(l, calc(0.48 + clamp(0, (0.04 - c) * 1000, 1) * 0.52)) calc(c * min(l, calc(0.48 + clamp(0, (0.04 - c) * 1000, 1) * 0.52)) / max(l, 0.001)) h);
+  --color-primary-fill-foreground: oklch(from var(--color-primary-fill) calc(round(1.0636 - l) * 0.98) calc(round(1.0636 - l) * c * 0.15) h);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  /* neo/ui theme v3: a theme can set any step by itself; otherwise it is a multiple of --radius. */
+  --radius-xs: var(--neo-radius-xs, calc(var(--radius) * 0.25));
+  --radius-sm: var(--neo-radius-sm, calc(var(--radius) * 0.5));
+  --radius-md: var(--neo-radius-md, calc(var(--radius) * 0.75));
+  --radius-lg: var(--neo-radius-lg, var(--radius));
+  --radius-xl: var(--neo-radius-xl, calc(var(--radius) * 1.5));
+  --radius-2xl: var(--neo-radius-2xl, calc(var(--radius) * 2));
+  --radius-3xl: var(--neo-radius-3xl, calc(var(--radius) * 3));
+  --radius-4xl: var(--neo-radius-4xl, calc(var(--radius) * 4));
+  --default-transition-duration: var(--neo-duration-fast);
+  --default-transition-timing-function: var(--neo-ease-default);
+  /* neo/ui: the font utilities read the theme's families (theme-tokens.ts sets --neo-font-*). */
+  --font-sans: var(--neo-font-sans);
+  --font-mono: var(--neo-font-mono);
+}
+
+:root {
+  --neo-radius-xs: 0.125rem;
+  --neo-radius-sm: 0.1875rem;
+  --neo-radius-md: 0.25rem;
+  --neo-radius-lg: 0.25rem;
+  --neo-radius-xl: 0.375rem;
+  --neo-radius-2xl: 0.375rem;
+  --neo-radius-3xl: 0.375rem;
+  --neo-radius-4xl: 0.375rem;
+  --neo-radius-pill: 0.25rem;
+  --radius-pill: 0.25rem;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--neo-font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A scroll box holds its own absolutely placed children, such as visually hidden labels, so they cannot widen the page. */
+.overflow-x-auto {
+  position: relative;
+}
+/* A table inside a card runs to the card's edges; its pager keeps the card's inner padding. */
+.bg-card [data-slot="data-table-pagination"] {
+  padding: 0 0.75rem 0.75rem;
+}
+
+/* A width past 1700px gets a third column where a page has one. */
+@theme { --breakpoint-3xl: 106.25rem; }
