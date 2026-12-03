@@ -2,7 +2,7 @@
 
 Charts, maps and dashboard parts for React. Made for shadcn/ui and Tailwind CSS v4.
 
-This repo holds 19 parts from neo/ui. The full library has 448 components and 269 blocks, free at [neoui.si](https://neoui.si).
+This repo holds 19 parts from neo/ui. The full library has 450 components and 270 blocks, free at [neoui.si](https://neoui.si).
 
 ## Add one to your app
 
